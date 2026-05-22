@@ -1,0 +1,12 @@
+{
+  "name": "betkaPvP-tier-server",
+  "version": "1.0.0",
+  "description": "BetkaPvP tier test backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
